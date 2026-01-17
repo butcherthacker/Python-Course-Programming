@@ -1,0 +1,103 @@
+"""
+-------------------------------------------------------
+Lab/Assignment Testing
+-------------------------------------------------------
+Author: Angus Thacker
+ID:     169061398
+Email:  thac1398@mylaurier.ca
+Version: 2024-03-29
+-------------------------------------------------------
+"""
+-------------------------------------------------------
+t01
+-------------------------------------------------------
+Here is the resulting list 'a' after the base 10 radix sort:
+[1, 2, 4, 9, 99, 143, 332]
+Here is the resulting list 'b' after the base 10 radix sort:
+[]
+Here is the resulting list 'c' after the base 10 radix sort:
+[1, 2, 3, 4, 5, 6, 7, 8]
+Here is the resulting list 'd' after the base 10 radix sort:
+[1, 2, 3, 4, 5, 6, 7, 8]
+
+
+-------------------------------------------------------
+t02
+-------------------------------------------------------
+Here is the first value in the linked list 'a' after the base 10 radix sort:
+1
+Here is the last value in the linked list 'a' after the base 10 radix sort:
+332
+Here is the full resulting list 'a' after the base 10 radix sort:
+1, 2, 4, 9, 99, 143, 332
+
+Here is the first value in the linked list 'b' after the base 10 radix sort:
+None
+Here is the last value in the linked list 'b' after the base 10 radix sort:
+None
+Here is the full resulting list 'b' after the base 10 radix sort:
+
+
+Here is the first value in the linked list 'c' after the base 10 radix sort:
+1
+Here is the last value in the linked list 'c' after the base 10 radix sort:
+8
+Here is the full resulting list 'c' after the base 10 radix sort:
+1, 2, 3, 4, 5, 6, 7, 8
+
+Here is the first value in the linked list 'd' after the base 10 radix sort:
+1
+Here is the last value in the linked list 'd' after the base 10 radix sort:
+8
+Here is the full resulting list 'd' after the base 10 radix sort:
+1, 2, 3, 4, 5, 6, 7, 8
+
+
+
+
+-------------------------------------------------------
+t03
+-------------------------------------------------------
+Here is the resulting list 'a' after the gnome sort algorithm:
+[1, 2, 4, 9, 99, 143, 332]
+Here is the resulting list 'b' after the gnome sort algorithm:
+[]
+Here is the resulting list 'c' after the gnome sort algorithm:
+[1, 2, 3, 4, 5, 6, 7, 8]
+Here is the resulting list 'd' after the gnome sort algorithm:
+[1, 2, 3, 4, 5, 6, 7, 8]
+
+
+-------------------------------------------------------
+t04
+-------------------------------------------------------
+Here is the first value in the linked list 'a' after the gnome sort algorithm:
+1
+Here is the last value in the linked list 'a' after the gnome sort algorithm:
+332
+Here is the full resulting list 'a' after the gnome sort algorithm:
+1, 2, 4, 9, 99, 143, 332
+
+Here is the first value in the linked list 'b' after the gnome sort algorithm:
+None
+Here is the last value in the linked list 'b' after the gnome sort algorithm:
+None
+Here is the full resulting list 'b' after the gnome sort algorithm:
+
+
+Here is the first value in the linked list 'c' after the gnome sort algorithm:
+1
+Here is the last value in the linked list 'c' after the gnome sort algorithm:
+8
+Here is the full resulting list 'c' after the gnome sort algorithm:
+1, 2, 3, 4, 5, 6, 7, 8
+
+Here is the first value in the linked list 'd' after the gnome sort algorithm:
+1
+Here is the last value in the linked list 'd' after the gnome sort algorithm:
+8
+Here is the full resulting list 'd' after the gnome sort algorithm:
+1, 2, 3, 4, 5, 6, 7, 8
+
+
+-------------------------------------------------------
