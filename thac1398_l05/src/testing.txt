@@ -1,0 +1,187 @@
+"""
+-------------------------------------------------------
+Lab/Assignment Testing
+-------------------------------------------------------
+Author: Angus Thacker
+ID:     169061398
+Email:  thac1398@mylaurier.ca
+Version: 2024-02-03
+-------------------------------------------------------
+"""
+-------------------------------------------------------
+t01
+-------------------------------------------------------
+Please input the x value to be recursed: 0
+Please input the y value to be recursed: 0
+The recursed answer is: 0
+
+
+Please input the x value to be recursed: -1
+Please input the y value to be recursed: 5
+The recursed answer is: -6
+
+
+Please input the x value to be recursed: 5
+Please input the y value to be recursed: -1
+The recursed answer is: 6
+
+
+Please input the x value to be recursed: 10
+Please input the y value to be recursed: 10
+The recursed answer is: 0
+
+
+Please input the x value to be recursed: 4
+Please input the y value to be recursed: 5
+The recursed answer is: -132
+
+
+-------------------------------------------------------
+t02
+-------------------------------------------------------
+Please input the first value to calculate the greatest common denominator with: 5
+Please input the second value to calculate the greatest common denominator with: 15
+The greatest common denominator of 5 and 15 is 5.
+
+
+Please input the first value to calculate the greatest common denominator with: 20
+Please input the second value to calculate the greatest common denominator with: 100
+The greatest common denominator of 20 and 100 is 20.
+
+
+Please input the first value to calculate the greatest common denominator with: 5
+Please input the second value to calculate the greatest common denominator with: 4
+The greatest common denominator of 5 and 4 is 1.
+
+
+Please input the first value to calculate the greatest common denominator with: 1
+Please input the second value to calculate the greatest common denominator with: 2
+The greatest common denominator of 1 and 2 is 1.
+
+
+Please input the first value to calculate the greatest common denominator with: 99
+Please input the second value to calculate the greatest common denominator with: 99
+The greatest common denominator of 99 and 99 is 99.
+
+
+-------------------------------------------------------
+t03
+-------------------------------------------------------
+Please input the string to count the vowels in: thr re n vwls n ths strng
+The number of vowels in thr re n vwls n ths strng is: 1
+
+
+Please input the string to count the vowels in: So cool!
+The number of vowels in So cool! is: 3
+
+
+Please input the string to count the vowels in: I like this string.
+The number of vowels in I like this string. is: 5
+
+
+Please input the string to count the vowels in: 12345
+The number of vowels in 12345 is: 0
+
+
+-------------------------------------------------------
+t04
+-------------------------------------------------------
+Please input the base value to calculate with: 2
+Please input the power value to calculate with: 2
+2 to the power of 2 is 4.
+
+
+Please input the base value to calculate with: 10
+Please input the power you wish to raise the base value to: 10
+10 to the power of 10 is 10000000000.
+
+
+Please input the base value to calculate with: 4
+Please input the power you wish to raise the base value to: 5
+4 to the power of 5 is 1024.
+
+
+Please input the base value to calculate with: 1
+Please input the power you wish to raise the base value to: 1
+1 to the power of 1 is 1.
+
+
+Please input the base value to calculate with: 9
+Please input the power you wish to raise the base value to: 0
+9 to the power of 0 is 1.
+
+
+Please input the base value to calculate with: 0
+Please input the power you wish to raise the base value to: 10
+0 to the power of 10 is 0.
+
+
+-------------------------------------------------------
+t05
+-------------------------------------------------------
+Please input the string to test if it's a palindrome: si anna is
+si anna is is a palindrome.
+
+
+Please input the string to test if it's a palindrome: 123 aaa 213445
+123 aaa 213445 is a palindrome.
+
+
+Please input the string to test if it's a palindrome: Not a palindrome.
+Not a palindrome. is not a palindrome.
+
+
+Please input the string to test if it's a palindrome: A man, a plan, a canal, Panama!
+A man, a plan, a canal, Panama! is a palindrome.
+
+
+Please input the string to test if it's a palindrome: Bobb
+Bobb is not a palindrome.
+
+
+-------------------------------------------------------
+t06
+-------------------------------------------------------
+Please input the first value to add to the list ('!' to stop): 1
+Please input the next value to add to the list ('!' to stop): 2
+Please input the next value to add to the list ('!' to stop): 2
+Please input the next value to add to the list ('!' to stop): 2
+Please input the next value to add to the list ('!' to stop): 2
+Please input the next value to add to the list ('!' to stop): 1
+Please input the next value to add to the list ('!' to stop): 3
+Please input the next value to add to the list ('!' to stop): 4
+Please input the next value to add to the list ('!' to stop): 5
+Please input the next value to add to the list ('!' to stop): 6
+Please input the next value to add to the list ('!' to stop): !
+The given list is: ['1', '2', '2', '2', '2', '1', '3', '4', '5', '6']. The resulting set is: ['1', '2', '3', '4', '5', '6'].
+
+
+Please input the first value to add to the list ('!' to stop): 1
+Please input the next value to add to the list ('!' to stop): 1
+Please input the next value to add to the list ('!' to stop): 1
+Please input the next value to add to the list ('!' to stop): 1
+Please input the next value to add to the list ('!' to stop): 1
+Please input the next value to add to the list ('!' to stop): 1
+Please input the next value to add to the list ('!' to stop): 1
+Please input the next value to add to the list ('!' to stop): 4
+Please input the next value to add to the list ('!' to stop): !
+The given list is: ['1', '1', '1', '1', '1', '1', '1', '4']. The resulting set is: ['1', '4'].
+
+
+Please input the first value to add to the list ('!' to stop): !
+The given list is: []. The resulting set is: [].
+
+
+Please input the first value to add to the list ('!' to stop): 0
+Please input the next value to add to the list ('!' to stop): -1
+Please input the next value to add to the list ('!' to stop): 1
+Please input the next value to add to the list ('!' to stop): 2
+Please input the next value to add to the list ('!' to stop): -1
+Please input the next value to add to the list ('!' to stop): 0
+Please input the next value to add to the list ('!' to stop): 99
+Please input the next value to add to the list ('!' to stop): 100
+Please input the next value to add to the list ('!' to stop): !
+The given list is: ['0', '-1', '1', '2', '-1', '0', '99', '100']. The resulting set is: ['0', '-1', '1', '2', '99', '100'].
+
+
+-------------------------------------------------------
