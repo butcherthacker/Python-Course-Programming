@@ -1,0 +1,329 @@
+"""
+-------------------------------------------------------
+Lab/Assignment Testing
+-------------------------------------------------------
+Author: Angus Thacker
+ID:     169061398
+Email:  thac1398@mylaurier.ca
+Version: 2024-01-11
+-------------------------------------------------------
+"""
+-------------------------------------------------------
+t01
+-------------------------------------------------------
+Please input the number of values in the list: 0
+Please input the low end of the desired list value range: 0
+Please input the high end of the desired list value range: 0
+[]
+The new list without duplicates is: [].
+
+
+Please input the number of values in the list: 10
+Please input the low end of the desired list value range: 0
+Please input the high end of the desired list value range: 100
+[72, 85, 90, 83, 85, 36, 72, 59, 37, 27]
+The new list without duplicates is: [72, 85, 90, 83, 36, 59, 37, 27].
+
+
+Please input the number of values in the list: 15
+Please input the low end of the desired list value range: -5
+Please input the high end of the desired list value range: 5
+[-1, 3, -2, -5, -3, 2, 0, 0, 1, -3, -4, 5, -3, 0, -2]
+The new list without duplicates is: [-1, 3, -2, -5, -3, 2, 0, 1, -4, 5].
+
+
+-------------------------------------------------------
+t02
+-------------------------------------------------------
+Enter an integer for the first list (enter 0 to stop): 10
+Enter an integer for the first list (enter 0 to stop): 10
+Enter an integer for the first list (enter 0 to stop): 10
+Enter an integer for the first list (enter 0 to stop): 10
+Enter an integer for the first list (enter 0 to stop): 20
+Enter an integer for the first list (enter 0 to stop): 234
+Enter an integer for the first list (enter 0 to stop): 22
+Enter an integer for the first list (enter 0 to stop): 34
+Enter an integer for the first list (enter 0 to stop): 0
+The first list given is: [10, 10, 10, 10, 20, 234, 22, 34]
+Enter an integer for the second list (enter 0 to stop): 10
+Enter an integer for the second list (enter 0 to stop): 22
+Enter an integer for the second list (enter 0 to stop): 55
+Enter an integer for the second list (enter 0 to stop): 66
+Enter an integer for the second list (enter 0 to stop): 9
+Enter an integer for the second list (enter 0 to stop): 1
+Enter an integer for the second list (enter 0 to stop): 7
+Enter an integer for the second list (enter 0 to stop): 0
+The second list given is: [10, 22, 55, 66, 9, 1, 7]
+The altered first list containing no contents of the second list is: [20, 234, 34]
+
+
+Enter an integer for the first list (enter 0 to stop): 1
+Enter an integer for the first list (enter 0 to stop): 2
+Enter an integer for the first list (enter 0 to stop): 1
+Enter an integer for the first list (enter 0 to stop): 1
+Enter an integer for the first list (enter 0 to stop): 1
+Enter an integer for the first list (enter 0 to stop): 4
+Enter an integer for the first list (enter 0 to stop): 5
+Enter an integer for the first list (enter 0 to stop): 7
+Enter an integer for the first list (enter 0 to stop): 99
+Enter an integer for the first list (enter 0 to stop): -1
+Enter an integer for the first list (enter 0 to stop): 0
+The first list given is: [1, 2, 1, 1, 1, 4, 5, 7, 99, -1]
+Enter an integer for the second list (enter 0 to stop): -1
+Enter an integer for the second list (enter 0 to stop): 1
+Enter an integer for the second list (enter 0 to stop): 22
+Enter an integer for the second list (enter 0 to stop): 11
+Enter an integer for the second list (enter 0 to stop): 23
+Enter an integer for the second list (enter 0 to stop): 34
+Enter an integer for the second list (enter 0 to stop): 5
+Enter an integer for the second list (enter 0 to stop): 0
+The second list given is: [-1, 1, 22, 11, 23, 34, 5]
+The altered first list containing no contents of the second list is: [2, 4, 7, 99]
+
+
+Enter an integer for the first list (enter 0 to stop): 1
+Enter an integer for the first list (enter 0 to stop): 2
+Enter an integer for the first list (enter 0 to stop): 3
+Enter an integer for the first list (enter 0 to stop): 4
+Enter an integer for the first list (enter 0 to stop): 5
+Enter an integer for the first list (enter 0 to stop): 0
+The first list given is: [1, 2, 3, 4, 5]
+Enter an integer for the second list (enter 0 to stop): 0
+The second list given is: []
+The altered first list containing no contents of the second list is: [1, 2, 3, 4, 5]
+
+
+Enter an integer for the first list (enter 0 to stop): 0
+The first list given is: []
+Enter an integer for the second list (enter 0 to stop): 0
+The second list given is: []
+The altered first list containing no contents of the second list is: []
+
+-------------------------------------------------------
+t03
+-------------------------------------------------------
+Please input the string of words: Hopefully they add the latest version of Eclipse to the Laurier lab machines.
+Hpflly thy dd th ltst vrsn f clps t th Lrr lb mchns.
+
+
+Please input the string of words: An apple a day keeps the doctor away.
+n ppl  dy kps th dctr wy.
+
+
+Please input the string of words: ./.?!?.,/.#321
+./.?!?.,/.#321
+
+
+Please input the string of words: disemvowel
+dsmvwl
+
+-------------------------------------------------------
+t04
+-------------------------------------------------------
+Enter the number of the file you wish to work with: 2
+The number of upper-case letters in the file: 5
+The number of lower-case letters in the file: 25
+The number of digits in the file: 40
+The number of white-space characters in the file: 5
+The number of other characters in the file: 15
+
+
+Enter the number of the file you wish to work with: 1
+The number of upper-case letters in the file: 50
+The number of lower-case letters in the file: 114
+The number of digits in the file: 15
+The number of white-space characters in the file: 45
+The number of other characters in the file: 15
+
+
+Enter the number of the file you wish to work with: 3
+The number of upper-case letters in the file: 19
+The number of lower-case letters in the file: 73
+The number of digits in the file: 99
+The number of white-space characters in the file: 9
+The number of other characters in the file: 28
+
+
+Enter the number of the file you wish to work with: 4
+The number of upper-case letters in the file: 7
+The number of lower-case letters in the file: 152
+The number of digits in the file: 8
+The number of white-space characters in the file: 42
+The number of other characters in the file: 15
+
+
+Enter the number of the file you wish to work with: 5
+The number of upper-case letters in the file: 7
+The number of lower-case letters in the file: 152
+The number of digits in the file: 8
+The number of white-space characters in the file: 42
+The number of other characters in the file: 15
+
+
+-------------------------------------------------------
+t05
+-------------------------------------------------------
+Please input the year being examined: 2024
+The year 2024 is a leap year!
+
+
+Please input the year being examined: 1
+The year 1 is not a leap year.
+
+
+Please input the year being examined: 1000
+The year 1000 is not a leap year.
+
+
+Please input the year being examined: 2016
+The year 2016 is a leap year!
+
+
+-------------------------------------------------------
+t06
+-------------------------------------------------------
+Please input the suggested Python variable name: 99problems
+This would not be a valid Python variable name.
+
+
+Please input the suggested Python variable name: _best_variable_ever_
+This would be a valid Python variable name.
+
+
+Please input the suggested Python variable name: money$$$$$$$
+This would not be a valid Python variable name.
+
+
+Please input the suggested Python variable name: 
+This would not be a valid Python variable name.
+
+
+Please input the suggested Python variable name: name
+This would be a valid Python variable name.
+
+
+-------------------------------------------------------
+t07
+-------------------------------------------------------
+Please input the number of values in the list: 5
+Please input the low end of the desired list value range: -5
+Please input the high end of the desired list value range: 5
+[1, 2, 0, 3, 2]
+The maximum difference between adjacent list values is: 3.
+
+
+Please input the number of values in the list: 10
+Please input the low end of the desired list value range: -10
+Please input the high end of the desired list value range: 10
+[-5, -5, 1, -2, 10, 4, 7, 0, -1, 3]
+The maximum difference between adjacent list values is: 12.
+
+
+Please input the number of values in the list: 10
+Please input the low end of the desired list value range: 0
+Please input the high end of the desired list value range: 100
+[29, 12, 44, 75, 64, 98, 49, 60, 14, 72]
+The maximum difference between adjacent list values is: 58.
+
+
+Please input the number of values in the list: 0
+Please input the low end of the desired list value range: 0
+Please input the high end of the desired list value range: 0
+[]
+The maximum difference between adjacent list values is: 0.
+
+
+Please input the number of values in the list: 10
+Please input the low end of the desired list value range: 1
+Please input the high end of the desired list value range: 1
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+The maximum difference between adjacent list values is: 0.
+
+
+-------------------------------------------------------
+t08
+-------------------------------------------------------
+Please input the number of rows for the matrix: 5
+Please input the number of columns for the matrix: 5
+Please input the minimum generation value: 0
+Please input the maximum generation value: 10
+[[1.5966088392793298, 8.376210917058026, 7.538152969079538, 1.9612390685508208, 7.651974745795079], [9.463858642352058, 0.6220317185058233, 0.9288212755747627, 0.1429810751046645, 9.224747650118932], [4.2759144730188225, 5.968054052509098, 2.3472887829528863, 4.190677319566323, 1.218609726911588], [3.4617719737704364, 1.2675800879323995, 1.7004427265759736, 5.08739311876652, 5.548305639882464], [6.393210775501381, 9.47113224303224, 8.60823970918395, 7.156695948507071, 2.4474430334586392]]
+The smallest number in the matrix is: 0.1429810751046645
+The largest number in the matrix is: 9.47113224303224
+The total of all numbers in the matrix is: 116.64938651298884
+The average of all numbers in the matrix is: 4.67
+
+
+Please input the number of rows for the matrix: 3
+Please input the number of columns for the matrix: 4
+Please input the minimum generation value: 0
+Please input the maximum generation value: 100
+[[56.655026311790316, 93.51376597419507, 55.74426826185509, 81.12917767049281], [95.04381145806903, 46.47053707266776, 82.30813373244114, 51.22568010216505], [63.89751165994676, 14.747601855516113, 70.35785874651445, 47.158815103882965]]
+The smallest number in the matrix is: 14.747601855516113
+The largest number in the matrix is: 95.04381145806903
+The total of all numbers in the matrix is: 758.2521879495366
+The average of all numbers in the matrix is: 63.19
+
+
+Please input the number of rows for the matrix: 0
+Please input the number of columns for the matrix: 0
+Please input the minimum generation value: 0
+Please input the maximum generation value: 0
+[]
+The smallest number in the matrix is: 0
+The largest number in the matrix is: 0
+The total of all numbers in the matrix is: 0
+The average of all numbers in the matrix is: 0.00
+
+
+Please input the number of rows for the matrix: 3
+Please input the number of columns for the matrix: 4
+Please input the minimum generation value: 0
+Please input the maximum generation value: 10
+[[7.624890010440035, 5.171171898753152, 5.666744756812749, 7.9210943883843115], [8.145741675007635, 6.4583850705459325, 0.24755689570512884, 8.95526844231965], [6.3666585362860895, 3.025772448432292, 1.221608228993022, 8.170918883663228]]
+The smallest number in the matrix is: 0.24755689570512884
+The largest number in the matrix is: 8.95526844231965
+The total of all numbers in the matrix is: 68.97581123534323
+The average of all numbers in the matrix is: 5.75
+
+
+-------------------------------------------------------
+t09
+-------------------------------------------------------
+Please input the number of rows for the matrices: 3
+Please input the number of columns for the matrices: 3
+Please input the minimum generation value for the first matrix: 0
+Please input the maximum generation value for the first matrix: 10
+Please input the minimum generation value for the second matrix: 0
+Please input the maximum generation value for the second matrix: 100
+Please input the type of values desired: int
+Matrix 1: [[2, 1, 2], [6, 5, 9], [6, 3, 5]]
+Matrix 2: [[67, 63, 28], [73, 9, 19], [10, 61, 59]]
+Matrix 3: [[69, 64, 30], [79, 14, 28], [16, 64, 64]]
+
+
+Please input the number of rows for the matrices: 2
+Please input the number of columns for the matrices: 2
+Please input the minimum generation value for the first matrix: -5
+Please input the maximum generation value for the first matrix: 0
+Please input the minimum generation value for the second matrix: 5
+Please input the maximum generation value for the second matrix: 10
+Please input the type of values desired: int
+Matrix 1: [[-1, -1], [-4, -2]]
+Matrix 2: [[6, 5], [10, 10]]
+Matrix 3: [[5, 4], [6, 8]]
+
+
+Please input the number of rows for the matrices: 4
+Please input the number of columns for the matrices: 3
+Please input the minimum generation value for the first matrix: 0
+Please input the maximum generation value for the first matrix: 10
+Please input the minimum generation value for the second matrix: 0
+Please input the maximum generation value for the second matrix: 10
+Please input the type of values desired: float
+Matrix 1: [[7.834226255268055, 2.7204251322067483, 9.432973154242237], [2.509286743555305, 2.011257417622713, 6.40433183562604], [3.238665852522243, 9.356605993953684, 6.630159338672343], [5.652956873788986, 7.6828928288387495, 4.452103681375116]]
+Matrix 2: [[7.115816110722475, 6.455711289382926, 1.4470855177417097], [1.7946341339443828, 0.6067375123642582, 6.545651655502482], [1.6506366357377122, 6.579703141629921, 4.4268828731851], [1.577810145259264, 0.7349986899190386, 8.6714514669166]]
+Matrix 3: [[14.95004236599053, 9.176136421589675, 10.880058671983948], [4.303920877499688, 2.6179949299869714, 12.949983491128522], [4.889302488259956, 15.936309135583606, 11.057042211857443], [7.230767019048249, 8.417891518757788, 13.123555148291716]]
+
+
+-------------------------------------------------------
