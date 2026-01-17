@@ -1,0 +1,281 @@
+"""
+-------------------------------------------------------
+Lab/Assignment Testing
+-------------------------------------------------------
+Author: Angus Thacker
+ID:     169061398
+Email:  thac1398@mylaurier.ca
+Version: 2024-02-03
+-------------------------------------------------------
+"""
+-------------------------------------------------------
+t01
+-------------------------------------------------------
+Check if the queue is empty? (Y/N) Y
+The queue is currently empty.
+Would you like to test inserting elements into the circular queue? (Y/N) Y
+The queue is not currently empty.
+Would you like to peek at the top element in the queue? (Y/N) Y
+The first element in the queue is: Thing 1
+Would you like to test removing the top element from the queue? (Y/N) Y
+The following element has been removed from the queue: Thing 1
+Would you like to peek at the new top element in the queue? (Y/N) Y
+The top element in the queue is: Thing 2
+Would you like to test comparing to a second circular queue? (Y/N) Y
+The two queues are not equal.
+Would you like to reinsert the missing value and compare the queues again? (Y/N) Y
+The two queues are equal.
+
+The first queue contains: [None, 'Thing 2', 'Thing 3', 'Thing 1', None, None, None, None, None, None].
+The front of the first queue is at position '1' and its rear is at position '4'.
+
+The second queue contains: ['Thing 2', 'Thing 3', 'Thing 1', None, None, None, None, None, None, None].
+The front of the second queue is at position '0' and its rear is at position '3'.
+
+
+-------------------------------------------------------
+t02
+-------------------------------------------------------
+Check if the queue is empty? (Y/N) Y
+The queue is currently empty.
+Would you like to test inserting elements onto the queue? (Y/N) Y
+The queue is not currently empty.
+Would you like to test comparing to a second queue? (Y/N) Y
+The two queues are not equal.
+Here are the full contents of the first queue:
+Thing 1
+Thing 2
+Thing 3
+Here are the full contents of the second queue:
+Thing 2
+Thing 3
+Thing 1
+Would you like to test comparing to a third queue? (Y/N) Y
+The two queues are equal.
+Here are the full contents of the first queue:
+Thing 1
+Thing 2
+Thing 3
+Here are the full contents of the third queue:
+Thing 1
+Thing 2
+Thing 3
+
+
+-------------------------------------------------------
+t03
+-------------------------------------------------------
+Here are the full contents of the queue:
+Red Fish
+Blue Fish
+Old Fish
+New Fish
+Redder Fish
+Bluer Fish
+Older Fish
+Newer Fish
+
+The contents of the queue are being split with values alternating into the targets.
+Check if the queue is empty? (Y/N) Y
+The original queue is currently empty.
+The new first queue contains: ['Red Fish', 'Old Fish', 'Redder Fish', 'Older Fish'].
+The new second queue contains: ['Blue Fish', 'New Fish', 'Bluer Fish', 'Newer Fish'].
+
+
+-------------------------------------------------------
+t04
+-------------------------------------------------------
+Here are the full contents of the queue:
+Red Fish
+Blue Fish
+Old Fish
+New Fish
+Redder Fish
+Bluer Fish
+Older Fish
+Newer Fish
+
+The contents of the queue are being split with values alternating into the targets.
+Check if the queue is empty? (Y/N) Y
+The original queue is currently empty.
+The new first queue contains: ['Red Fish', 'Old Fish', 'Redder Fish', 'Older Fish'].
+The new second queue contains: ['Blue Fish', 'New Fish', 'Bluer Fish', 'Newer Fish'].
+
+
+-------------------------------------------------------
+t05
+-------------------------------------------------------
+Here are the full contents of the queue:
+1
+2
+3
+4
+5
+6
+7
+8
+What key value would you like to split the queue around? 3
+The contents of the queue are being split around the target: 3.
+Check if the queue is empty? (Y/N) Y
+The original queue is currently empty.
+The new first queue contains: [1, 2].
+The new second queue contains: [3, 4, 5, 6, 7, 8].
+
+
+Here are the full contents of the queue:
+1
+2
+3
+4
+5
+6
+7
+8
+What key value would you like to split the queue around? 6
+The contents of the queue are being split around the target: 6.
+Check if the queue is empty? (Y/N) Y
+The original queue is currently empty.
+The new first queue contains: [1, 2, 3, 4, 5].
+The new second queue contains: [6, 7, 8].
+
+
+Here are the full contents of the queue:
+1
+2
+3
+4
+5
+6
+7
+8
+What key value would you like to split the queue around? 8
+The contents of the queue are being split around the target: 8.
+Check if the queue is empty? (Y/N) Y
+The original queue is currently empty.
+The new first queue contains: [1, 2, 3, 4, 5, 6, 7].
+The new second queue contains: [8].
+
+
+Here are the full contents of the queue:
+1
+2
+3
+4
+5
+6
+7
+8
+What key value would you like to split the queue around? 10
+The contents of the queue are being split around the target: 10.
+Check if the queue is empty? (Y/N) Y
+The original queue is currently empty.
+The new first queue contains: [1, 2, 3, 4, 5, 6, 7, 8].
+The new second queue contains: [].
+
+
+Here are the full contents of the queue:
+1
+2
+3
+4
+5
+6
+7
+8
+What key value would you like to split the queue around? 0
+The contents of the queue are being split around the target: 0.
+Check if the queue is empty? (Y/N) Y
+The original queue is currently empty.
+The new first queue contains: [].
+The new second queue contains: [1, 2, 3, 4, 5, 6, 7, 8].
+
+
+-------------------------------------------------------
+t06
+-------------------------------------------------------
+Here are the full contents of the queue:
+1
+2
+3
+4
+5
+6
+7
+8
+What key value would you like to split the queue around? 3
+The contents of the queue are being split around the target: 3.
+Check if the queue is empty? (Y/N) Y
+The original queue is currently empty.
+The new first queue contains: [1, 2].
+The new second queue contains: [3, 4, 5, 6, 7, 8].
+
+
+Here are the full contents of the queue:
+1
+2
+3
+4
+5
+6
+7
+8
+What key value would you like to split the queue around? 6
+The contents of the queue are being split around the target: 6.
+Check if the queue is empty? (Y/N) Y
+The original queue is currently empty.
+The new first queue contains: [1, 2, 3, 4, 5].
+The new second queue contains: [6, 7, 8].
+
+
+Here are the full contents of the queue:
+1
+2
+3
+4
+5
+6
+7
+8
+What key value would you like to split the queue around? 8
+The contents of the queue are being split around the target: 8.
+Check if the queue is empty? (Y/N) Y
+The original queue is currently empty.
+The new first queue contains: [1, 2, 3, 4, 5, 6, 7].
+The new second queue contains: [8].
+
+
+Here are the full contents of the queue:
+1
+2
+3
+4
+5
+6
+7
+8
+What key value would you like to split the queue around? 10
+The contents of the queue are being split around the target: 10.
+Check if the queue is empty? (Y/N) Y
+The original queue is currently empty.
+The new first queue contains: [1, 2, 3, 4, 5, 6, 7, 8].
+The new second queue contains: [].
+
+
+Here are the full contents of the queue:
+1
+2
+3
+4
+5
+6
+7
+8
+What key value would you like to split the queue around? 0
+The contents of the queue are being split around the target: 0.
+Check if the queue is empty? (Y/N) Y
+The original queue is currently empty.
+The new first queue contains: [].
+The new second queue contains: [1, 2, 3, 4, 5, 6, 7, 8].
+
+
+-------------------------------------------------------
