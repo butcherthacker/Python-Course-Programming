@@ -1,0 +1,261 @@
+"""
+-------------------------------------------------------
+Lab/Assignment Testing
+-------------------------------------------------------
+Author: Angus Thacker
+ID:     169061398
+Email:  thac1398@mylaurier.ca
+Version: 2024-03-15
+-------------------------------------------------------
+"""
+-------------------------------------------------------
+t01
+-------------------------------------------------------
+The contents of 'foods.txt' are now being hashed.
+Hashes
+Hash     Slot Key
+-------- ---- --------------------
+     695    2 Lasagna, 7
+    1355    4 Butter Chicken, 2
+    1284    3 Moo Goo Guy Pan, 1
+    1521    2 Vegetable Alicha, 3
+    1147    6 Spanakopita, 5
+    1132    5 Chirashi Don, 6
+    1244    5 Canuck Burger, 0
+     949    4 Turducken, 8
+    1277    3 Shark Fin Soup, 1
+     704    4 Chamuco, 4
+     518    0 Natto, 6
+    1630    6 Canada Goose Chili, 0
+    3011    1 Diet Free-Range Gluten-free Water, 8
+    1450    1 Kung Pao Chicken, 1
+    1751    1 General Tao Chicken, 1
+    2130    2 Spicy Vegetable Moo Shu, 1
+     657    6 BBQ Pork, 1
+    1329    6 Orange Chicken, 1
+    2595    5 Vegetables with Cashew Nuts, 1
+    1232    0 Lemon Chicken, 1
+    2027    4 Beef with Green Pepper, 1
+    1760    3 Sweet and Sour Pork, 1
+    1492    1 Szechuan Shrimp, 1
+     740    5 Poutine, 0
+    1046    3 Teppanyaki, 6
+    1011    3 Greek Salad, 5
+    1034    5 Fettuccine, 7
+     834    1 Teriyaki, 6
+    1070    6 Shortbread , 9
+     729    1 Pavlova, 10
+    1889    6 Hokey Pokey Ice Cream, 10
+     615    6 Fricot, 0
+     956    4 Chip Butty, 11
+    1357    6 Grilled Salmon, 0
+     726    5 Ravioli, 7
+     495    5 Crepe, 7
+     909    6 Fried Rice, 1
+    1504    6 Pepperoni Pizza, 7
+    1204    0 Chicken Kabob, 2
+    1072    1 Panzerotti, 7
+    1183    0 Spring Rolls, 1
+    1551    4 Chicken Chow Mein, 1
+    1245    6 Chicken Wings, 8
+
+Here is the resulting hash table:
+
+7 slots
+
+----------------------------------------
+Slot 0
+
+Name:       Spring Rolls
+Origin:     1
+Vegetarian: True
+Calories:   200
+Name:       Chicken Kabob
+Origin:     2
+Vegetarian: False
+Calories:   167
+Name:       Lemon Chicken
+Origin:     1
+Vegetarian: False
+Calories:   226
+Name:       Natto
+Origin:     6
+Vegetarian: True
+Calories:   212
+----------------------------------------
+Slot 1
+
+Name:       Panzerotti
+Origin:     7
+Vegetarian: False
+Calories:   770
+Name:       Pavlova
+Origin:     10
+Vegetarian: True
+Calories:   272
+Name:       Teriyaki
+Origin:     6
+Vegetarian: False
+Calories:   233
+Name:       Szechuan Shrimp
+Origin:     1
+Vegetarian: False
+Calories:   516
+Name:       General Tao Chicken
+Origin:     1
+Vegetarian: False
+Calories:   850
+Name:       Kung Pao Chicken
+Origin:     1
+Vegetarian: False
+Calories:   229
+Name:       Diet Free-Range Gluten-free Water
+Origin:     8
+Vegetarian: True
+Calories:   0
+----------------------------------------
+Slot 2
+
+Name:       Spicy Vegetable Moo Shu
+Origin:     1
+Vegetarian: True
+Calories:   140
+Name:       Vegetable Alicha
+Origin:     3
+Vegetarian: True
+Calories:   138
+Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135
+----------------------------------------
+Slot 3
+
+Name:       Greek Salad
+Origin:     5
+Vegetarian: True
+Calories:   185
+Name:       Teppanyaki
+Origin:     6
+Vegetarian: False
+Calories:   200
+Name:       Sweet and Sour Pork
+Origin:     1
+Vegetarian: False
+Calories:   231
+Name:       Shark Fin Soup
+Origin:     1
+Vegetarian: False
+Calories:   46
+Name:       Moo Goo Guy Pan
+Origin:     1
+Vegetarian: False
+Calories:   272
+----------------------------------------
+Slot 4
+
+Name:       Chicken Chow Mein
+Origin:     1
+Vegetarian: False
+Calories:   178
+Name:       Chip Butty
+Origin:     11
+Vegetarian: True
+Calories:   956
+Name:       Beef with Green Pepper
+Origin:     1
+Vegetarian: False
+Calories:   251
+Name:       Chamuco
+Origin:     4
+Vegetarian: True
+Calories:   150
+Name:       Turducken
+Origin:     8
+Vegetarian: False
+Calories:   12240
+Name:       Butter Chicken
+Origin:     2
+Vegetarian: False
+Calories:   490
+----------------------------------------
+Slot 5
+
+Name:       Crepe
+Origin:     7
+Vegetarian: True
+Calories:   186
+Name:       Ravioli
+Origin:     7
+Vegetarian: False
+Calories:   246
+Name:       Fettuccine
+Origin:     7
+Vegetarian: False
+Calories:   266
+Name:       Poutine
+Origin:     0
+Vegetarian: False
+Calories:   710
+Name:       Vegetables with Cashew Nuts
+Origin:     1
+Vegetarian: True
+Calories:   143
+Name:       Canuck Burger
+Origin:     0
+Vegetarian: False
+Calories:   7500
+Name:       Chirashi Don
+Origin:     6
+Vegetarian: False
+Calories:   600
+----------------------------------------
+Slot 6
+
+Name:       Chicken Wings
+Origin:     8
+Vegetarian: False
+Calories:   298
+Name:       Pepperoni Pizza
+Origin:     7
+Vegetarian: False
+Calories:   713
+Name:       Fried Rice
+Origin:     1
+Vegetarian: False
+Calories:   425
+Name:       Grilled Salmon
+Origin:     0
+Vegetarian: False
+Calories:   511
+Name:       Fricot
+Origin:     0
+Vegetarian: False
+Calories:   360
+Name:       Hokey Pokey Ice Cream
+Origin:     10
+Vegetarian: True
+Calories:   106
+Name:       Shortbread 
+Origin:     9
+Vegetarian: True
+Calories:   502
+Name:       Orange Chicken
+Origin:     1
+Vegetarian: False
+Calories:   800
+Name:       BBQ Pork
+Origin:     1
+Vegetarian: False
+Calories:   920
+Name:       Canada Goose Chili
+Origin:     0
+Vegetarian: False
+Calories:   199
+Name:       Spanakopita
+Origin:     5
+Vegetarian: True
+Calories:   260
+----------------------------------------
+
+-------------------------------------------------------
