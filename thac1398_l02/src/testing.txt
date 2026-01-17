@@ -1,0 +1,85 @@
+"""
+-------------------------------------------------------
+Lab/Assignment Testing
+-------------------------------------------------------
+Author: Angus Thacker
+ID:     169061398
+Email:  thac1398@mylaurier.ca
+Version: 2024-01-19
+-------------------------------------------------------
+"""
+-------------------------------------------------------
+t01
+-------------------------------------------------------
+Check if the stack is empty? (Y/N) Y
+The stack is currently empty.
+Would you like to test pushing elements onto the stack? (Y/N) Y
+The stack is not currently empty.
+Would you like to peek at the top element in the stack? (Y/N) Y
+The top element in the stack is: Thing 3
+Would you like to test popping the top element from the stack? (Y/N) Y
+The following element has been popped from the stack: Thing 3
+Would you like to peek at the new top element in the stack? (Y/N) Y
+The top element in the stack is: Thing 2
+
+
+
+-------------------------------------------------------
+t02
+-------------------------------------------------------
+The following array is being pushed onto the stack: [0, 1, 2, 3, 4, 5]
+The array has now been pushed onto the stack and is empty: []
+Here are the full contents of the stack:
+0
+1
+2
+3
+4
+5
+
+
+-------------------------------------------------------
+t03
+-------------------------------------------------------
+The contents of the array are being popped into the target array.
+Check if the stack is empty? (Y/N) Y
+The stack is currently empty.
+The resulting target array is: ['Red Fish', 'Blue Fish', 'Old Fish', 'New Fish']
+
+
+-------------------------------------------------------
+t04
+-------------------------------------------------------
+Test for all stack methods with an empty list:
+The stack is empty.
+The following array is being pushed onto the stack: ['Green', 'Eggs', 'And', 'Ham']
+Test for all of the stack methods:
+The stack is not empty.
+'Ham' is the first item in the stack.
+'Ham' has been popped off the stack.
+'And' is now the first item in the stack.
+
+
+-------------------------------------------------------
+t05
+-------------------------------------------------------
+Test for all stack methods with an empty list:
+The stack is empty.
+
+The contents of 'foods.txt' are now being pushed onto the stack.
+The stack is not empty.
+'Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135' is the first item in the stack.
+'Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135' has been popped off the stack.
+'Name:       Butter Chicken
+Origin:     2
+Vegetarian: False
+Calories:   490' is now the first item in the stack.
+
+
+-------------------------------------------------------
