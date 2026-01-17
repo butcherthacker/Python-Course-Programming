@@ -1,0 +1,173 @@
+"""
+-------------------------------------------------------
+Lab/Assignment Testing
+-------------------------------------------------------
+Author: Angus Thacker
+ID:     169061398
+Email:  thac1398@mylaurier.ca
+Version: 2024-02-16
+-------------------------------------------------------
+"""
+-------------------------------------------------------
+t01
+-------------------------------------------------------
+Testing for errors with an empty queue:
+The empty queue has 0 items.
+
+Testing method eq:
+True
+
+Testing combining two queues.
+The combination of both queues is:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+
+Testing peeking at the front of the queue.
+Here is the item at the front of the queue:
+1
+
+Testing queue front remove.
+Here is the item removed from the front of the queue:
+1
+
+Testing queue split alt.
+First queue after splitting:
+1
+3
+5
+
+Second queue after splitting:
+2
+4
+6
+
+Testing appending second queue to first queue.
+1
+3
+5
+2
+4
+6
+
+Testing moving front of queue to rear.
+1
+3
+5
+2
+4
+6
+8
+
+
+
+-------------------------------------------------------
+t02
+-------------------------------------------------------
+Testing for errors with an empty queue:
+The empty queue has 0 items.
+
+Testing method eq:
+False
+
+Testing combining two queues.
+The combination of both queues is:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+
+Testing peeking at the front of the queue.
+Here is the item at the front of the queue:
+1
+
+Testing queue front remove.
+Here is the item removed from the front of the queue:
+1
+
+Testing queue split alt.
+First queue after splitting:
+1
+3
+5
+
+Second queue after splitting:
+2
+4
+6
+
+Testing appending second queue to first queue.
+1
+3
+5
+2
+4
+6
+
+Testing moving front of queue to rear.
+1
+3
+5
+2
+4
+6
+8
+
+Testing queue split around key value '3'.
+First queue after splitting:
+1
+2
+
+Second queue after splitting:
+3
+4
+5
+6
+
+
+
+-------------------------------------------------------
+t03
+-------------------------------------------------------
+Testing for errors with an empty deque:
+The empty queue has 0 items.
+
+Testing method eq:
+True
+
+Testing combining two deque.
+
+Testing peeking at the front of the queue.
+Here is the item at the front of the queue:
+3
+
+Testing peeking at the rear of the queue.
+Here is the item at the rear of the queue:
+5
+
+Testing queue front remove.
+Here is the item removed from the front of the queue:
+3
+
+Testing queue rear remove.
+Here is the item removed from the rear of the queue:
+5
+Queue after removing:
+2
+1
+4
+
+
+
+-------------------------------------------------------
