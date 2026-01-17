@@ -1,0 +1,350 @@
+"""
+-------------------------------------------------------
+Lab/Assignment Testing
+-------------------------------------------------------
+Author: Angus Thacker
+ID:     169061398
+Email:  thac1398@mylaurier.ca
+Version: 2024-02-16
+-------------------------------------------------------
+"""
+-------------------------------------------------------
+t01
+-------------------------------------------------------
+Testing for errors with an empty list:
+
+Testing method getitem:
+Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135
+
+Testing method eq:
+True
+Testing cleaning food list.
+The new food list after cleaning is:
+Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135
+Name:       Butter Chicken
+Origin:     2
+Vegetarian: False
+Calories:   490
+Name:       Vegetable Alicha
+Origin:     3
+Vegetarian: True
+Calories:   138
+
+Testing combining two food lists.
+The combined list of food items 1 and 2 is:
+Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135
+Name:       Butter Chicken
+Origin:     2
+Vegetarian: False
+Calories:   490
+
+Testing intersection of two food lists.
+The the intersection of the two food lists is:
+Name:       Butter Chicken
+Origin:     2
+Vegetarian: False
+Calories:   490
+
+Testing prepend with food list.
+The new food list after prepend is:
+Name:       Alphagetti
+Origin:     9
+Vegetarian: True
+Calories:   None
+Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135
+Name:       Butter Chicken
+Origin:     2
+Vegetarian: False
+Calories:   490
+Name:       Vegetable Alicha
+Origin:     3
+Vegetarian: True
+Calories:   138
+
+Testing list remove front.
+Here is the food item removed from the front:
+Name:       Alphagetti
+Origin:     9
+Vegetarian: True
+Calories:   None
+
+Testing list remove many.
+The new food list after remove many.
+Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135
+Name:       Butter Chicken
+Origin:     2
+Vegetarian: False
+Calories:   490
+
+Testing list split.
+First list after splitting:
+Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135
+Name:       Butter Chicken
+Origin:     2
+Vegetarian: False
+Calories:   490
+Name:       Moo Goo Guy Pan
+Origin:     1
+Vegetarian: False
+Calories:   272
+
+Second list after splitting:
+Name:       Spanakopita
+Origin:     5
+Vegetarian: True
+Calories:   260
+Name:       Chirashi Don
+Origin:     6
+Vegetarian: False
+Calories:   600
+Name:       Canuck Burger
+Origin:     0
+Vegetarian: False
+Calories:   7500
+
+Testing list split alt.
+First list after alt splitting:
+Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135
+Name:       Moo Goo Guy Pan
+Origin:     1
+Vegetarian: False
+Calories:   272
+Name:       Chirashi Don
+Origin:     6
+Vegetarian: False
+Calories:   600
+
+Second list after alt splitting:
+Name:       Butter Chicken
+Origin:     2
+Vegetarian: False
+Calories:   490
+Name:       Spanakopita
+Origin:     5
+Vegetarian: True
+Calories:   260
+Name:       Canuck Burger
+Origin:     0
+Vegetarian: False
+Calories:   7500
+
+Testing list union after splitting.
+Combined list after union:
+Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135
+Name:       Butter Chicken
+Origin:     2
+Vegetarian: False
+Calories:   490
+Name:       Moo Goo Guy Pan
+Origin:     1
+Vegetarian: False
+Calories:   272
+Name:       Spanakopita
+Origin:     5
+Vegetarian: True
+Calories:   260
+Name:       Chirashi Don
+Origin:     6
+Vegetarian: False
+Calories:   600
+Name:       Canuck Burger
+Origin:     0
+Vegetarian: False
+Calories:   7500
+
+
+
+-------------------------------------------------------
+t02
+-------------------------------------------------------
+Testing for errors with an empty list:
+
+Testing method getitem:
+Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135
+
+Testing method eq:
+True
+Testing cleaning food list.
+The new food list after cleaning is:
+Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135
+Name:       Butter Chicken
+Origin:     2
+Vegetarian: False
+Calories:   490
+Name:       Vegetable Alicha
+Origin:     3
+Vegetarian: True
+Calories:   138
+
+Testing combining two food lists.
+The combined list of food items 1 and 2 is:
+Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135
+Name:       Butter Chicken
+Origin:     2
+Vegetarian: False
+Calories:   490
+
+Testing intersection of two food lists.
+The the intersection of the two food lists is:
+Name:       Butter Chicken
+Origin:     2
+Vegetarian: False
+Calories:   490
+
+Testing prepend with food list.
+The new food list after prepend is:
+Name:       Alphagetti
+Origin:     9
+Vegetarian: True
+Calories:   None
+Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135
+Name:       Butter Chicken
+Origin:     2
+Vegetarian: False
+Calories:   490
+Name:       Vegetable Alicha
+Origin:     3
+Vegetarian: True
+Calories:   138
+
+Testing list remove front.
+Here is the food item removed from the front:
+Name:       Alphagetti
+Origin:     9
+Vegetarian: True
+Calories:   None
+
+Testing list remove many.
+The new food list after remove many.
+Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135
+Name:       Butter Chicken
+Origin:     2
+Vegetarian: False
+Calories:   490
+
+Testing list split.
+First list after splitting:
+Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135
+Name:       Butter Chicken
+Origin:     2
+Vegetarian: False
+Calories:   490
+Name:       Moo Goo Guy Pan
+Origin:     1
+Vegetarian: False
+Calories:   272
+
+Second list after splitting:
+Name:       Spanakopita
+Origin:     5
+Vegetarian: True
+Calories:   260
+Name:       Chirashi Don
+Origin:     6
+Vegetarian: False
+Calories:   600
+Name:       Canuck Burger
+Origin:     0
+Vegetarian: False
+Calories:   7500
+
+Testing list split alt.
+First list after alt splitting:
+Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135
+Name:       Moo Goo Guy Pan
+Origin:     1
+Vegetarian: False
+Calories:   272
+Name:       Chirashi Don
+Origin:     6
+Vegetarian: False
+Calories:   600
+
+Second list after alt splitting:
+Name:       Butter Chicken
+Origin:     2
+Vegetarian: False
+Calories:   490
+Name:       Spanakopita
+Origin:     5
+Vegetarian: True
+Calories:   260
+Name:       Canuck Burger
+Origin:     0
+Vegetarian: False
+Calories:   7500
+
+Testing list union after splitting.
+Combined list after union:
+Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135
+Name:       Butter Chicken
+Origin:     2
+Vegetarian: False
+Calories:   490
+Name:       Moo Goo Guy Pan
+Origin:     1
+Vegetarian: False
+Calories:   272
+Name:       Spanakopita
+Origin:     5
+Vegetarian: True
+Calories:   260
+Name:       Chirashi Don
+Origin:     6
+Vegetarian: False
+Calories:   600
+Name:       Canuck Burger
+Origin:     0
+Vegetarian: False
+Calories:   7500
+
+
+-------------------------------------------------------
