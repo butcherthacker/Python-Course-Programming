@@ -1,0 +1,491 @@
+"""
+-------------------------------------------------------
+Lab/Assignment Testing
+-------------------------------------------------------
+Author: Angus Thacker
+ID:     169061398
+Email:  thac1398@mylaurier.ca
+Version: 2024-03-02
+-------------------------------------------------------
+"""
+-------------------------------------------------------
+t01
+-------------------------------------------------------
+The contents of 'foods.txt' are now being appended to the linked list.
+Searching for the food item at index 4:
+
+The previous food is:
+Name:       Vegetable Alicha
+Origin:     3
+Vegetarian: True
+Calories:   138
+
+The current food is:
+Name:       Spanakopita
+Origin:     5
+Vegetarian: True
+Calories:   260
+
+The index of the food object is: 4
+
+
+
+-------------------------------------------------------
+t02
+-------------------------------------------------------
+The contents of 'foods.txt' are now being appended to the linked list.
+The first and second list are identical.
+The first and third list are not identical.
+
+
+-------------------------------------------------------
+t03
+-------------------------------------------------------
+The contents of 'foods.txt' are now being appended to the linked list.
+Spitting the list by alternating indices:
+
+The first list with all even items:
+Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135
+Name:       Moo Goo Guy Pan
+Origin:     1
+Vegetarian: False
+Calories:   272
+Name:       Spanakopita
+Origin:     5
+Vegetarian: True
+Calories:   260
+Name:       Canuck Burger
+Origin:     0
+Vegetarian: False
+Calories:   7500
+Name:       Shark Fin Soup
+Origin:     1
+Vegetarian: False
+Calories:   46
+Name:       Natto
+Origin:     6
+Vegetarian: True
+Calories:   212
+Name:       Diet Free-Range Gluten-free Water
+Origin:     8
+Vegetarian: True
+Calories:   0
+Name:       General Tao Chicken
+Origin:     1
+Vegetarian: False
+Calories:   850
+Name:       BBQ Pork
+Origin:     1
+Vegetarian: False
+Calories:   920
+Name:       Vegetables with Cashew Nuts
+Origin:     1
+Vegetarian: True
+Calories:   143
+Name:       Beef with Green Pepper
+Origin:     1
+Vegetarian: False
+Calories:   251
+Name:       Szechuan Shrimp
+Origin:     1
+Vegetarian: False
+Calories:   516
+Name:       Teppanyaki
+Origin:     6
+Vegetarian: False
+Calories:   200
+Name:       Fettuccine
+Origin:     7
+Vegetarian: False
+Calories:   266
+Name:       Shortbread 
+Origin:     9
+Vegetarian: True
+Calories:   502
+Name:       Hokey Pokey Ice Cream
+Origin:     10
+Vegetarian: True
+Calories:   106
+Name:       Chip Butty
+Origin:     11
+Vegetarian: True
+Calories:   956
+Name:       Ravioli
+Origin:     7
+Vegetarian: False
+Calories:   246
+Name:       Fried Rice
+Origin:     1
+Vegetarian: False
+Calories:   425
+Name:       Chicken Kabob
+Origin:     2
+Vegetarian: False
+Calories:   167
+Name:       Spring Rolls
+Origin:     1
+Vegetarian: True
+Calories:   200
+Name:       Chicken Wings
+Origin:     8
+Vegetarian: False
+Calories:   298
+
+The second list with all odd items:
+Name:       Butter Chicken
+Origin:     2
+Vegetarian: False
+Calories:   490
+Name:       Vegetable Alicha
+Origin:     3
+Vegetarian: True
+Calories:   138
+Name:       Chirashi Don
+Origin:     6
+Vegetarian: False
+Calories:   600
+Name:       Turducken
+Origin:     8
+Vegetarian: False
+Calories:   12240
+Name:       Chamuco
+Origin:     4
+Vegetarian: True
+Calories:   150
+Name:       Canada Goose Chili
+Origin:     0
+Vegetarian: False
+Calories:   199
+Name:       Kung Pao Chicken
+Origin:     1
+Vegetarian: False
+Calories:   229
+Name:       Spicy Vegetable Moo Shu
+Origin:     1
+Vegetarian: True
+Calories:   140
+Name:       Orange Chicken
+Origin:     1
+Vegetarian: False
+Calories:   800
+Name:       Lemon Chicken
+Origin:     1
+Vegetarian: False
+Calories:   226
+Name:       Sweet and Sour Pork
+Origin:     1
+Vegetarian: False
+Calories:   231
+Name:       Poutine
+Origin:     0
+Vegetarian: False
+Calories:   710
+Name:       Greek Salad
+Origin:     5
+Vegetarian: True
+Calories:   185
+Name:       Teriyaki
+Origin:     6
+Vegetarian: False
+Calories:   233
+Name:       Pavlova
+Origin:     10
+Vegetarian: True
+Calories:   272
+Name:       Fricot
+Origin:     0
+Vegetarian: False
+Calories:   360
+Name:       Grilled Salmon
+Origin:     0
+Vegetarian: False
+Calories:   511
+Name:       Crepe
+Origin:     7
+Vegetarian: True
+Calories:   186
+Name:       Pepperoni Pizza
+Origin:     7
+Vegetarian: False
+Calories:   713
+Name:       Panzerotti
+Origin:     7
+Vegetarian: False
+Calories:   770
+Name:       Chicken Chow Mein
+Origin:     1
+Vegetarian: False
+Calories:   178
+
+
+
+-------------------------------------------------------
+t04
+-------------------------------------------------------
+The contents of 'foods.txt' are now being appended to the linked list.
+
+Here are the items appearing in both the first and second list:
+Name:       Moo Goo Guy Pan
+Origin:     1
+Vegetarian: False
+Calories:   272
+Name:       Vegetable Alicha
+Origin:     3
+Vegetarian: True
+Calories:   138
+
+Here are the items appearing in both the second and third list:
+
+
+
+-------------------------------------------------------
+t05
+-------------------------------------------------------
+The contents of 'foods.txt' are now being appended to the linked list.
+
+Here are all the items appearing in either the first or second list:
+Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135
+Name:       Butter Chicken
+Origin:     2
+Vegetarian: False
+Calories:   490
+Name:       Moo Goo Guy Pan
+Origin:     1
+Vegetarian: False
+Calories:   272
+Name:       Vegetable Alicha
+Origin:     3
+Vegetarian: True
+Calories:   138
+Name:       Spanakopita
+Origin:     5
+Vegetarian: True
+Calories:   260
+Name:       Chirashi Don
+Origin:     6
+Vegetarian: False
+Calories:   600
+
+Here are all the items appearing in either the second or third list:
+Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135
+Name:       Butter Chicken
+Origin:     2
+Vegetarian: False
+Calories:   490
+Name:       Moo Goo Guy Pan
+Origin:     1
+Vegetarian: False
+Calories:   272
+Name:       Vegetable Alicha
+Origin:     3
+Vegetarian: True
+Calories:   138
+Name:       Spanakopita
+Origin:     5
+Vegetarian: True
+Calories:   260
+Name:       Chirashi Don
+Origin:     6
+Vegetarian: False
+Calories:   600
+Name:       Canuck Burger
+Origin:     0
+Vegetarian: False
+Calories:   7500
+Name:       Turducken
+Origin:     8
+Vegetarian: False
+Calories:   12240
+
+
+
+-------------------------------------------------------
+t06
+-------------------------------------------------------
+The contents of 'foods.txt' are now being appended to the linked list.
+Printing the foods list after being reversed:
+Name:       Chicken Wings
+Origin:     8
+Vegetarian: False
+Calories:   298
+Name:       Chicken Chow Mein
+Origin:     1
+Vegetarian: False
+Calories:   178
+Name:       Spring Rolls
+Origin:     1
+Vegetarian: True
+Calories:   200
+Name:       Panzerotti
+Origin:     7
+Vegetarian: False
+Calories:   770
+Name:       Chicken Kabob
+Origin:     2
+Vegetarian: False
+Calories:   167
+Name:       Pepperoni Pizza
+Origin:     7
+Vegetarian: False
+Calories:   713
+Name:       Fried Rice
+Origin:     1
+Vegetarian: False
+Calories:   425
+Name:       Crepe
+Origin:     7
+Vegetarian: True
+Calories:   186
+Name:       Ravioli
+Origin:     7
+Vegetarian: False
+Calories:   246
+Name:       Grilled Salmon
+Origin:     0
+Vegetarian: False
+Calories:   511
+Name:       Chip Butty
+Origin:     11
+Vegetarian: True
+Calories:   956
+Name:       Fricot
+Origin:     0
+Vegetarian: False
+Calories:   360
+Name:       Hokey Pokey Ice Cream
+Origin:     10
+Vegetarian: True
+Calories:   106
+Name:       Pavlova
+Origin:     10
+Vegetarian: True
+Calories:   272
+Name:       Shortbread 
+Origin:     9
+Vegetarian: True
+Calories:   502
+Name:       Teriyaki
+Origin:     6
+Vegetarian: False
+Calories:   233
+Name:       Fettuccine
+Origin:     7
+Vegetarian: False
+Calories:   266
+Name:       Greek Salad
+Origin:     5
+Vegetarian: True
+Calories:   185
+Name:       Teppanyaki
+Origin:     6
+Vegetarian: False
+Calories:   200
+Name:       Poutine
+Origin:     0
+Vegetarian: False
+Calories:   710
+Name:       Szechuan Shrimp
+Origin:     1
+Vegetarian: False
+Calories:   516
+Name:       Sweet and Sour Pork
+Origin:     1
+Vegetarian: False
+Calories:   231
+Name:       Beef with Green Pepper
+Origin:     1
+Vegetarian: False
+Calories:   251
+Name:       Lemon Chicken
+Origin:     1
+Vegetarian: False
+Calories:   226
+Name:       Vegetables with Cashew Nuts
+Origin:     1
+Vegetarian: True
+Calories:   143
+Name:       Orange Chicken
+Origin:     1
+Vegetarian: False
+Calories:   800
+Name:       BBQ Pork
+Origin:     1
+Vegetarian: False
+Calories:   920
+Name:       Spicy Vegetable Moo Shu
+Origin:     1
+Vegetarian: True
+Calories:   140
+Name:       General Tao Chicken
+Origin:     1
+Vegetarian: False
+Calories:   850
+Name:       Kung Pao Chicken
+Origin:     1
+Vegetarian: False
+Calories:   229
+Name:       Diet Free-Range Gluten-free Water
+Origin:     8
+Vegetarian: True
+Calories:   0
+Name:       Canada Goose Chili
+Origin:     0
+Vegetarian: False
+Calories:   199
+Name:       Natto
+Origin:     6
+Vegetarian: True
+Calories:   212
+Name:       Chamuco
+Origin:     4
+Vegetarian: True
+Calories:   150
+Name:       Shark Fin Soup
+Origin:     1
+Vegetarian: False
+Calories:   46
+Name:       Turducken
+Origin:     8
+Vegetarian: False
+Calories:   12240
+Name:       Canuck Burger
+Origin:     0
+Vegetarian: False
+Calories:   7500
+Name:       Chirashi Don
+Origin:     6
+Vegetarian: False
+Calories:   600
+Name:       Spanakopita
+Origin:     5
+Vegetarian: True
+Calories:   260
+Name:       Vegetable Alicha
+Origin:     3
+Vegetarian: True
+Calories:   138
+Name:       Moo Goo Guy Pan
+Origin:     1
+Vegetarian: False
+Calories:   272
+Name:       Butter Chicken
+Origin:     2
+Vegetarian: False
+Calories:   490
+Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135
+
+
+
+-------------------------------------------------------
