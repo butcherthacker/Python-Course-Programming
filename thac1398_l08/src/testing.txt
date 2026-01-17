@@ -1,0 +1,245 @@
+"""
+-------------------------------------------------------
+Lab/Assignment Testing
+-------------------------------------------------------
+Author: Angus Thacker
+ID:     169061398
+Email:  thac1398@mylaurier.ca
+Version: 2024-03-08
+-------------------------------------------------------
+"""
+-------------------------------------------------------
+t01
+-------------------------------------------------------
+Test printing Letter 'A': (A, .-)
+Test printing Letter 'B': (B, -...)
+Test printing Letter 'C': (C, -.-.)
+Testing for appropriate comparisons between letters:
+Are letters 'A' and 'B' equal?
+No.
+Is letter 'A' found before letter 'B'?
+Yes.
+Is letter 'C' found before or equal to letter 'B'?
+No.
+Is letter 'C' found before or equal to letter 'C'?
+Yes.
+
+
+-------------------------------------------------------
+t02
+-------------------------------------------------------
+Test printing code for letter 'A': (A, .-)
+Test printing code for letter 'B': (B, -...)
+Test printing code for letter 'C': (C, -.-.)
+Testing for appropriate comparisons between letters:
+Is the code for 'A' equal to the code for 'B'?
+No.
+Is the code for 'A' found before the code for 'B'?
+Yes.
+Is the code for 'C' found before or equal the code for 'B'?
+No.
+Is the code for 'C' found before or equal the code for 'C'?
+Yes.
+
+
+-------------------------------------------------------
+t03
+-------------------------------------------------------
+Printing the contents of the BST:
+(A, .-)
+(B, -...)
+(C, -.-.)
+(D, -..)
+(E, .)
+(F, ..-.)
+(G, --.)
+(H, ....)
+(I, ..)
+(J, .---)
+(K, -.-)
+(L, .-..)
+(M, --)
+(N, -.)
+(O, ---)
+(P, .--.)
+(Q, --.-)
+(R, .-.)
+(S, ...)
+(T, -)
+(U, ..-)
+(V, ...-)
+(W, .--)
+(X, -..-)
+(Y, -.--)
+(Z, --..)
+
+
+-------------------------------------------------------
+t04
+-------------------------------------------------------
+Printing the contents of the BST:
+(.-, A)
+(-..., B)
+(..-., F)
+(-.-., C)
+(., E)
+(.., I)
+(...., H)
+(--., G)
+(-.., D)
+(.---, J)
+(..-, U)
+(..., S)
+(--, M)
+(-.-, K)
+(-..-, X)
+(.--, W)
+(.-.., L)
+(...-, V)
+(-, T)
+(---, O)
+(-., N)
+(-.--, Y)
+(.--., P)
+(--.-, Q)
+(.-., R)
+(--.., Z)
+
+
+-------------------------------------------------------
+t05
+-------------------------------------------------------
+The original string: 'A PERSON IS A PERSON NO MATTER HOW SMALL'
+The string encoded into Morse code:
+'.- 
+.--. . .-. ... --- -. 
+.. ... 
+.- 
+.--. . .-. ... --- -. 
+-. --- 
+-- .- - - . .-. 
+.... --- .-- 
+... -- .- .-.. .-.. '
+
+
+
+-------------------------------------------------------
+t06
+-------------------------------------------------------
+The string of Morse code:
+'-.-. --- --- .-.. 
+ -.-. --- --- .-..'
+The string decoded out of Morse code: 'COOL COOL'
+
+
+
+-------------------------------------------------------
+t07
+-------------------------------------------------------
+"""
+DATA1 Tree:
+
+A
+ \
+  B
+   \
+    C
+     \
+      D
+       \
+        E
+         \
+          F
+           \
+            G
+             \
+              H
+               \
+                I
+                 \
+                  J
+                   \
+                    K
+                     \
+                      L
+                       \
+                        M
+                         \
+                          N
+                           \
+                            O
+                             \
+                              P
+                               \
+                                Q
+                                 \
+                                  R
+                                   \
+                                    S
+                                     \
+                                      T
+                                       \
+                                        U
+                                         \
+                                          V
+                                           \
+                                            W
+                                             \
+                                              X
+                                               \
+                                                Y
+                                                 \
+                                                  Z
+                          
+
+
+DATA2 Tree:
+              M
+        /             \
+       F               T
+   /       \        /     \
+  C        J       P       W
+ / \      / \   /    \   /  \
+A  D     H  K  N     R  U    Y
+\   \   /\   \  \   /\   \   /\
+ B   E G I    L  O Q S   V  X  Z
+
+
+DATA3 Tree:
+
+                E
+        /              \
+       A                T
+        \            /     \
+         D          O       U
+        /         /   \      \
+       C        I      S      Y
+      /       /  \    /      / \
+     B       H     N R      W  Z
+            /     / /      /\
+           F     L P      V  X
+            \    /\ \
+            G   K M  Q
+               /
+              J
+
+
+
+
+
+Which of these three is the most inefficient tree? Why?
+DATA1 is the most inefficient tree because it functions like a linear list which is the worst case for efficiency having an average time complexity of O(n).
+
+
+Which of these is likely to be the most efficient tree?
+DATA2 is likely to be the most efficient tree since the data is in order of splitting and it will behave like a binary search.
+This means that the maximum height of the DATA2 tree will also be the lowest of the tree, likely requiring the you to traverse the fewest nodes on average to find any specific letter.
+
+
+How could you (theoretically) figure that out?
+You could figure out which tree is the most efficient by calculating the average time complexity to retrieve values for each of the three trees.
+The tree with the lowest average time complexity for retrieval would then be the most efficient tree to find any specific letter.
+"""
+
+
+-------------------------------------------------------
