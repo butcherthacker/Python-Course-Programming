@@ -1,0 +1,33 @@
+"""
+------------------------------------------------------------------------
+[Accesses List_linked.py to test the prepend, append and insert methods.]
+------------------------------------------------------------------------
+Author: Angus Thacker
+ID: 169061398
+Email: thac1398@mylaurier.ca
+__updated__ = "2024-02-15"
+------------------------------------------------------------------------
+"""
+#Imports
+from Food_utilities import read_foods
+from List_linked import List
+
+
+
+target = List()
+
+#Outputs
+print("The contents of 'foods.txt' are now being appended to the linked list.")
+file_handle = open("foods.txt", "r", encoding="utf-8")
+
+foods = read_foods(file_handle)
+
+for item in foods:
+    target.append(item)
+    
+target.prepend(foods[0])
+target.insert(3, foods[0])
+    
+print("Here are the contents of the linked list:")
+for item in target:
+    print(item)

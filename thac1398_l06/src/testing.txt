@@ -1,0 +1,291 @@
+"""
+-------------------------------------------------------
+Lab/Assignment Testing
+-------------------------------------------------------
+Author: Angus Thacker
+ID:     169061398
+Email:  thac1398@mylaurier.ca
+Version: 2024-02-15
+-------------------------------------------------------
+"""
+-------------------------------------------------------
+t01
+-------------------------------------------------------
+The contents of 'foods.txt' are now being appended to the linked list.
+Here are the contents of the linked list:
+Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135
+Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135
+Name:       Butter Chicken
+Origin:     2
+Vegetarian: False
+Calories:   490
+Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135
+Name:       Moo Goo Guy Pan
+Origin:     1
+Vegetarian: False
+Calories:   272
+Name:       Vegetable Alicha
+Origin:     3
+Vegetarian: True
+Calories:   138
+Name:       Spanakopita
+Origin:     5
+Vegetarian: True
+Calories:   260
+Name:       Chirashi Don
+Origin:     6
+Vegetarian: False
+Calories:   600
+Name:       Canuck Burger
+Origin:     0
+Vegetarian: False
+Calories:   7500
+Name:       Turducken
+Origin:     8
+Vegetarian: False
+Calories:   12240
+Name:       Shark Fin Soup
+Origin:     1
+Vegetarian: False
+Calories:   46
+Name:       Chamuco
+Origin:     4
+Vegetarian: True
+Calories:   150
+Name:       Natto
+Origin:     6
+Vegetarian: True
+Calories:   212
+Name:       Canada Goose Chili
+Origin:     0
+Vegetarian: False
+Calories:   199
+Name:       Diet Free-Range Gluten-free Water
+Origin:     8
+Vegetarian: True
+Calories:   0
+Name:       Kung Pao Chicken
+Origin:     1
+Vegetarian: False
+Calories:   229
+Name:       General Tao Chicken
+Origin:     1
+Vegetarian: False
+Calories:   850
+Name:       Spicy Vegetable Moo Shu
+Origin:     1
+Vegetarian: True
+Calories:   140
+Name:       BBQ Pork
+Origin:     1
+Vegetarian: False
+Calories:   920
+Name:       Orange Chicken
+Origin:     1
+Vegetarian: False
+Calories:   800
+Name:       Vegetables with Cashew Nuts
+Origin:     1
+Vegetarian: True
+Calories:   143
+Name:       Lemon Chicken
+Origin:     1
+Vegetarian: False
+Calories:   226
+Name:       Beef with Green Pepper
+Origin:     1
+Vegetarian: False
+Calories:   251
+Name:       Sweet and Sour Pork
+Origin:     1
+Vegetarian: False
+Calories:   231
+Name:       Szechuan Shrimp
+Origin:     1
+Vegetarian: False
+Calories:   516
+Name:       Poutine
+Origin:     0
+Vegetarian: False
+Calories:   710
+Name:       Teppanyaki
+Origin:     6
+Vegetarian: False
+Calories:   200
+Name:       Greek Salad
+Origin:     5
+Vegetarian: True
+Calories:   185
+Name:       Fettuccine
+Origin:     7
+Vegetarian: False
+Calories:   266
+Name:       Teriyaki
+Origin:     6
+Vegetarian: False
+Calories:   233
+Name:       Shortbread 
+Origin:     9
+Vegetarian: True
+Calories:   502
+Name:       Pavlova
+Origin:     10
+Vegetarian: True
+Calories:   272
+Name:       Hokey Pokey Ice Cream
+Origin:     10
+Vegetarian: True
+Calories:   106
+Name:       Fricot
+Origin:     0
+Vegetarian: False
+Calories:   360
+Name:       Chip Butty
+Origin:     11
+Vegetarian: True
+Calories:   956
+Name:       Grilled Salmon
+Origin:     0
+Vegetarian: False
+Calories:   511
+Name:       Ravioli
+Origin:     7
+Vegetarian: False
+Calories:   246
+Name:       Crepe
+Origin:     7
+Vegetarian: True
+Calories:   186
+Name:       Fried Rice
+Origin:     1
+Vegetarian: False
+Calories:   425
+Name:       Pepperoni Pizza
+Origin:     7
+Vegetarian: False
+Calories:   713
+Name:       Chicken Kabob
+Origin:     2
+Vegetarian: False
+Calories:   167
+Name:       Panzerotti
+Origin:     7
+Vegetarian: False
+Calories:   770
+Name:       Spring Rolls
+Origin:     1
+Vegetarian: True
+Calories:   200
+Name:       Chicken Chow Mein
+Origin:     1
+Vegetarian: False
+Calories:   178
+Name:       Chicken Wings
+Origin:     8
+Vegetarian: False
+Calories:   298
+
+
+-------------------------------------------------------
+t02
+-------------------------------------------------------
+#Imports
+from Food_utilities import read_foods
+from List_linked import List
+
+
+
+target = List()
+
+#Outputs
+print("The contents of 'foods.txt' are now being appended to the linked list.")
+file_handle = open("foods.txt", "r", encoding="utf-8")
+
+foods = read_foods(file_handle)
+
+for item in foods:
+    target.append(item)
+    
+    
+previous, current, index = target._linear_search(foods[9])
+print("Doing a linear search for the 10th foods item.")
+print(f"""Here is the previous node value:
+{previous._value}""")
+print(f"""Here is the current node value:
+{current._value}""")
+print(f"Here is the index of the node: {index}")
+
+
+-------------------------------------------------------
+t03
+-------------------------------------------------------
+Here are the full contents of the list:
+99
+99
+5
+4
+3
+2
+1
+The number '99' appears in the list 2 times
+The maximum value in the list is: 99
+The minimum value in the list is: 1
+
+
+-------------------------------------------------------
+t04
+-------------------------------------------------------
+The contents of 'foods.txt' are now being appended to the linked list.
+Searching for the 10th food item:
+Name:       Chamuco
+Origin:     4
+Vegetarian: True
+Calories:   150
+Here is the index of the 11th food item: 10
+Checking to see if the list contains a 12th food item: True
+
+
+
+-------------------------------------------------------
+t05
+-------------------------------------------------------
+The contents of 'foods.txt' are now being appended to the linked list.
+The first item in the list is:
+Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135
+Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135
+has now been removed from the list.
+The first item in the list is now:
+Name:       Butter Chicken
+Origin:     2
+Vegetarian: False
+Calories:   490
+
+
+-------------------------------------------------------
+t06
+-------------------------------------------------------
+The contents of 'foods.txt' are now being appended to the linked list.
+Item at index 0:
+Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135
+New item at index 0: Maple Syrup
+
+
+-------------------------------------------------------
