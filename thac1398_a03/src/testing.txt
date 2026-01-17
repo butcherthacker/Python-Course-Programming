@@ -1,0 +1,224 @@
+"""
+-------------------------------------------------------
+Lab/Assignment Testing
+-------------------------------------------------------
+Author: Angus Thacker
+ID:     169061398
+Email:  thac1398@mylaurier.ca
+Version: 2024-01-27
+-------------------------------------------------------
+"""
+-------------------------------------------------------
+t01
+-------------------------------------------------------
+Please input the first array of values ('!' to stop): 5
+Please input the first array of values ('!' to stop): 8
+Please input the first array of values ('!' to stop): 12
+Please input the first array of values ('!' to stop): 8
+Please input the first array of values ('!' to stop): !
+Please input the second array of values ('!' to stop): 3
+Please input the second array of values ('!' to stop): 6
+Please input the second array of values ('!' to stop): 1
+Please input the second array of values ('!' to stop): 7
+Please input the second array of values ('!' to stop): 9
+Please input the second array of values ('!' to stop): 14
+Please input the second array of values ('!' to stop): !
+Here are the full contents of the combined stack:
+14
+9
+7
+8
+1
+12
+6
+8
+3
+5
+
+
+Please input the first array of values ('!' to stop): 1
+Please input the first array of values ('!' to stop): 2
+Please input the first array of values ('!' to stop): 3
+Please input the first array of values ('!' to stop): !
+Please input the second array of values ('!' to stop): 1
+Please input the second array of values ('!' to stop): 2
+Please input the second array of values ('!' to stop): 3
+Please input the second array of values ('!' to stop): !
+Here are the full contents of the combined stack:
+3
+3
+2
+2
+1
+1
+
+
+Please input the first array of values ('!' to stop): !
+Please input the second array of values ('!' to stop): !
+Here are the full contents of the combined stack:
+
+
+Please input the first array of values ('!' to stop): 1
+Please input the first array of values ('!' to stop): !
+Please input the second array of values ('!' to stop): 1
+Please input the second array of values ('!' to stop): !
+Here are the full contents of the combined stack:
+1
+1
+
+
+-------------------------------------------------------
+t02
+-------------------------------------------------------
+Please input the first array of values ('!' to stop): 5
+Please input the first array of values ('!' to stop): 8
+Please input the first array of values ('!' to stop): 12
+Please input the first array of values ('!' to stop): 8
+Please input the first array of values ('!' to stop): !
+Please input the second array of values ('!' to stop): 3
+Please input the second array of values ('!' to stop): 6
+Please input the second array of values ('!' to stop): 1
+Please input the second array of values ('!' to stop): 7
+Please input the second array of values ('!' to stop): 9
+Please input the second array of values ('!' to stop): 14
+Please input the second array of values ('!' to stop): !
+Here are the full contents of the combined stack:
+14
+9
+7
+8
+1
+12
+6
+8
+3
+5
+
+
+Please input the first array of values ('!' to stop): 1
+Please input the first array of values ('!' to stop): 2
+Please input the first array of values ('!' to stop): 3
+Please input the first array of values ('!' to stop): !
+Please input the second array of values ('!' to stop): 1
+Please input the second array of values ('!' to stop): 2
+Please input the second array of values ('!' to stop): 3
+Please input the second array of values ('!' to stop): !
+Here are the full contents of the combined stack:
+3
+3
+2
+2
+1
+1
+
+
+Please input the first array of values ('!' to stop): !
+Please input the second array of values ('!' to stop): !
+Here are the full contents of the combined stack:
+
+
+Please input the first array of values ('!' to stop): 1
+Please input the first array of values ('!' to stop): !
+Please input the second array of values ('!' to stop): 1
+Please input the second array of values ('!' to stop): !
+Here are the full contents of the combined stack:
+1
+1
+
+
+-------------------------------------------------------
+t03
+-------------------------------------------------------
+Here are the full contents of the stack:
+New Fish
+Old Fish
+Blue Fish
+Red Fish
+
+
+The contents of the stack are being reversed.
+Here are the full contents of the reversed stack:
+Red Fish
+Blue Fish
+Old Fish
+New Fish
+
+
+-------------------------------------------------------
+t04
+-------------------------------------------------------
+Here are the full contents of the stack:
+New Fish
+Old Fish
+Blue Fish
+Red Fish
+
+
+The contents of the stack are being reversed.
+Here are the full contents of the reversed stack:
+Red Fish
+Blue Fish
+Old Fish
+New Fish
+
+
+-------------------------------------------------------
+t05
+-------------------------------------------------------
+Please enter a string for testing: racecar
+'racecar' is a palindrome.
+
+
+Please enter a string for testing: 123RaCeCar!!!!!
+'123RaCeCar!!!!!' is a palindrome.
+
+
+Please enter a string for testing: Able was I ere I saw Elba
+'Able was I ere I saw Elba' is a palindrome.
+
+
+Please enter a string for testing: Welcome to CP168!
+'Welcome to CP168!' is not a palindrome.
+
+
+Please enter a string for testing: A man, a plan, a canal, Panama!
+'A man, a plan, a canal, Panama!' is a palindrome.
+
+
+Please enter a string for testing: 123aa321
+'123aa321' is a palindrome.
+
+Please enter a string for testing: Surely this is a palindrome, right?
+'Surely this is a palindrome, right?' is not a palindrome.
+
+-------------------------------------------------------
+t06
+-------------------------------------------------------
+Please enter a string for testing: 12 5 -
+'12 5 -' evaluates to: 7.0.
+
+Please enter a string for testing: 4 5 + 12 * 2 3 * -
+'4 5 + 12 * 2 3 * -' evaluates to: 102.0.
+
+Please enter a string for testing: 4 6 + 7 + 1 + 5 -
+'4 6 + 7 + 1 + 5 -' evaluates to: 13.0.
+
+Please enter a string for testing: 9
+'9' evaluates to: 9.
+
+Please enter a string for testing: 9 9 -
+'9 9 -' evaluates to: 0.0.
+
+
+-------------------------------------------------------
+t07
+-------------------------------------------------------
+Solution to maze 1: ['A', 'C', 'E', 'X']
+Solution to maze 2: ['A', 'C', 'E', 'X']
+Solution to maze 3: None
+Solution to maze 4: ['X']
+Solution to maze 5: None
+Solution to maze 6: None
+
+
+-------------------------------------------------------
