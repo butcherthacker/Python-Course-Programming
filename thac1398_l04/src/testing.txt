@@ -1,0 +1,347 @@
+"""
+-------------------------------------------------------
+Lab/Assignment Testing
+-------------------------------------------------------
+Author: Angus Thacker
+ID:     169061398
+Email:  thac1398@mylaurier.ca
+Version: 2024-02-03
+-------------------------------------------------------
+"""
+-------------------------------------------------------
+t01
+-------------------------------------------------------
+Name:       None
+Origin:     1
+Vegetarian: None
+Calories:   None
+
+-------------------------------------------------------
+t02
+-------------------------------------------------------
+The following array is being inserted into the list: [0, 1, 2, 3, 4, 5]
+The array has now been inserted into the list and is empty: []
+Here are the full contents of the list:
+0
+1
+2
+3
+4
+5
+
+
+-------------------------------------------------------
+t03
+-------------------------------------------------------
+Here are the full contents of the list:
+Red Fish
+Blue Fish
+Old Fish
+New Fish
+
+The contents of the list are being removed into the target array.
+Check if the list is empty? (Y/N) Y
+The list is currently empty.
+The resulting target array is: ['Red Fish', 'Blue Fish', 'Old Fish', 'New Fish']
+
+-------------------------------------------------------
+t04
+-------------------------------------------------------
+Check if the list is empty? (Y/N) Y
+The list is currently empty.
+Would you like to test inserting elements onto the list? (Y/N) Y
+Would you like to test adding numbers or text to the list? (ABC/123) ABC
+The list is not currently empty.
+Would you like to find the maximum value in the list the list? (Y/N) Y
+The maximum value in the list is: My teeth are gold.
+Would you like to find the minimum value in the list the list? (Y/N) Y
+The minimum value in the list is: I have a bird.
+Here are the full contents of the new list:
+My hat is old.
+My teeth are gold.
+I have a bird.
+I like to hold.
+
+
+Check if the list is empty? (Y/N) Y
+The list is currently empty.
+Would you like to test inserting elements onto the list? (Y/N) Y
+Would you like to test adding numbers or text to the list? (ABC/123) 123
+The list is not currently empty.
+Would you like to find the maximum value in the list the list? (Y/N) Y
+The maximum value in the list is: 99
+Would you like to find the minimum value in the list the list? (Y/N) Y
+The minimum value in the list is: -1
+Here are the full contents of the new list:
+-1
+99
+54
+0.4
+
+
+-------------------------------------------------------
+t05
+-------------------------------------------------------
+The following arrays are being combined into a single list:
+[0, 2, 4, 6, 8, 10]
+[1, 3, 5, 7, 9]
+The arrays have now been combined into the list and are now empty:
+[]
+[]
+Here are the full contents of the new list:
+10
+9
+8
+7
+6
+5
+4
+3
+2
+1
+
+
+-------------------------------------------------------
+t06
+-------------------------------------------------------
+Test for all list methods with an empty list:
+The list is empty.
+The list is currently 0 items long.
+Here are the full contents of the list currently:
+
+The contents of 'foods.txt' are now being appended to the list.
+The list is not empty.
+The list is currently 43 items long.
+The following has been copied and inserted to the start of the list:
+        
+Name:       Butter Chicken
+Origin:     2
+Vegetarian: False
+Calories:   490
+
+The following item has been removed from the list:
+        
+Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135
+
+The following has been copied and appended to the end of the list:
+        
+Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135
+
+The maximum value in the list is:
+        
+Name:       Vegetables with Cashew Nuts
+Origin:     1
+Vegetarian: True
+Calories:   143
+
+The minimum value in the list is:
+        
+Name:       BBQ Pork
+Origin:     1
+Vegetarian: False
+Calories:   920
+
+Here are the full contents of the list currently:
+Here is the item in the list at position 4:
+
+Name:       Vegetable Alicha
+Origin:     3
+Vegetarian: True
+Calories:   138
+
+The item:
+
+Name:       Spanakopita
+Origin:     5
+Vegetarian: True
+Calories:   260
+
+is located at index 4
+
+The second item in the list occurs 2 times.
+
+Name:       Butter Chicken
+Origin:     2
+Vegetarian: False
+Calories:   490
+Name:       Butter Chicken
+Origin:     2
+Vegetarian: False
+Calories:   490
+Name:       Moo Goo Guy Pan
+Origin:     1
+Vegetarian: False
+Calories:   272
+Name:       Vegetable Alicha
+Origin:     3
+Vegetarian: True
+Calories:   138
+Name:       Spanakopita
+Origin:     5
+Vegetarian: True
+Calories:   260
+Name:       Chirashi Don
+Origin:     6
+Vegetarian: False
+Calories:   600
+Name:       Canuck Burger
+Origin:     0
+Vegetarian: False
+Calories:   7500
+Name:       Turducken
+Origin:     8
+Vegetarian: False
+Calories:   12240
+Name:       Shark Fin Soup
+Origin:     1
+Vegetarian: False
+Calories:   46
+Name:       Chamuco
+Origin:     4
+Vegetarian: True
+Calories:   150
+Name:       Natto
+Origin:     6
+Vegetarian: True
+Calories:   212
+Name:       Canada Goose Chili
+Origin:     0
+Vegetarian: False
+Calories:   199
+Name:       Diet Free-Range Gluten-free Water
+Origin:     8
+Vegetarian: True
+Calories:   0
+Name:       Kung Pao Chicken
+Origin:     1
+Vegetarian: False
+Calories:   229
+Name:       General Tao Chicken
+Origin:     1
+Vegetarian: False
+Calories:   850
+Name:       Spicy Vegetable Moo Shu
+Origin:     1
+Vegetarian: True
+Calories:   140
+Name:       BBQ Pork
+Origin:     1
+Vegetarian: False
+Calories:   920
+Name:       Orange Chicken
+Origin:     1
+Vegetarian: False
+Calories:   800
+Name:       Vegetables with Cashew Nuts
+Origin:     1
+Vegetarian: True
+Calories:   143
+Name:       Lemon Chicken
+Origin:     1
+Vegetarian: False
+Calories:   226
+Name:       Beef with Green Pepper
+Origin:     1
+Vegetarian: False
+Calories:   251
+Name:       Sweet and Sour Pork
+Origin:     1
+Vegetarian: False
+Calories:   231
+Name:       Szechuan Shrimp
+Origin:     1
+Vegetarian: False
+Calories:   516
+Name:       Poutine
+Origin:     0
+Vegetarian: False
+Calories:   710
+Name:       Teppanyaki
+Origin:     6
+Vegetarian: False
+Calories:   200
+Name:       Greek Salad
+Origin:     5
+Vegetarian: True
+Calories:   185
+Name:       Fettuccine
+Origin:     7
+Vegetarian: False
+Calories:   266
+Name:       Teriyaki
+Origin:     6
+Vegetarian: False
+Calories:   233
+Name:       Shortbread 
+Origin:     9
+Vegetarian: True
+Calories:   502
+Name:       Pavlova
+Origin:     10
+Vegetarian: True
+Calories:   272
+Name:       Hokey Pokey Ice Cream
+Origin:     10
+Vegetarian: True
+Calories:   106
+Name:       Fricot
+Origin:     0
+Vegetarian: False
+Calories:   360
+Name:       Chip Butty
+Origin:     11
+Vegetarian: True
+Calories:   956
+Name:       Grilled Salmon
+Origin:     0
+Vegetarian: False
+Calories:   511
+Name:       Ravioli
+Origin:     7
+Vegetarian: False
+Calories:   246
+Name:       Crepe
+Origin:     7
+Vegetarian: True
+Calories:   186
+Name:       Fried Rice
+Origin:     1
+Vegetarian: False
+Calories:   425
+Name:       Pepperoni Pizza
+Origin:     7
+Vegetarian: False
+Calories:   713
+Name:       Chicken Kabob
+Origin:     2
+Vegetarian: False
+Calories:   167
+Name:       Panzerotti
+Origin:     7
+Vegetarian: False
+Calories:   770
+Name:       Spring Rolls
+Origin:     1
+Vegetarian: True
+Calories:   200
+Name:       Chicken Chow Mein
+Origin:     1
+Vegetarian: False
+Calories:   178
+Name:       Chicken Wings
+Origin:     8
+Vegetarian: False
+Calories:   298
+Name:       Lasagna
+Origin:     7
+Vegetarian: False
+Calories:   135
+
+
+-------------------------------------------------------
